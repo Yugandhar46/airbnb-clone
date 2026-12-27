@@ -137,3 +137,28 @@ Sri Venkateshwara College of Engineering
 Developed as part of a Full Stack Development internship project.
 
 **Gipsey – Discover. Explore. Stay.**
+
+
+
+## 📸 Project Screenshots
+
+### Homepage
+![Gipsey Homepage](screenshots/homepage.png)
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Sign Up Page
+![Sign Up Page](screenshots/signup.png)
+
+### Explore Destinations
+![Explore Destinations](screenshots/explore-destinations.png)
+
+### Explore Beautiful Stays
+![Explore Stays](screenshots/explore-stays.png)
+
+### Property Listings
+![Property Listings](screenshots/property-listings.png)
+
+### About the Founder
+![About Gipsey](screenshots/about-founder.png)
